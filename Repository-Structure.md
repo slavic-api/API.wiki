@@ -1,9 +1,8 @@
 # Repository Structure
 
 The "Slavic Mythology Deities" repository is organized to provide easy access to deity data and related resources. Below is a breakdown of the directory structure:
-
-User
-slavic-api/API
+```
+User slavic-api/API
 ├── README.md
 ├── bg (directory)
 │   ├── 001.json
@@ -47,6 +46,8 @@ slavic-api/API
 │   ├── 002.json
 │   ├── ...
 │   └── 030.json
+
+```
 
 ## Main Files
 
