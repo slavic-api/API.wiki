@@ -1,5 +1,3 @@
-# Slavic Mythology Deities Model
-
 ## Overview
 
 The "Slavic Mythology Deities Model" is the core of our project, providing structured data and insights into the fascinating world of Slavic mythology. This model comprises a collection of 30 distinct Slavic deities, each meticulously curated to offer a deeper understanding of their attributes, domains, and significance in the mythology.
