@@ -26,14 +26,3 @@ This repository is a treasure trove of knowledge, featuring a comprehensive coll
 
 Start your journey into Slavic mythology today! Dive into the world of gods and goddesses who once commanded thunder, protected the weak, and embodied the essence of nature.
 
-[Explore Deities](/deities)
-
-## Contribute
-
-Help us expand and enrich this repository. Share your knowledge, insights, and passion for Slavic mythology by contributing to this project. Whether you're an expert or just curious, your input is invaluable.
-
-[Contribute Now](https://github.com/yourusername/Slavic-Mythology-Deities#contributions)
-
----
-
-Feel free to customize this content to fit the specific details and goals of your project. Don't forget to replace `yourusername` in the "Contribute Now" link with your actual GitHub username.
