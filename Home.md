@@ -1,7 +1,3 @@
-Certainly, here's an example of content you can use for the home page of your "Slavic Mythology Deities" project:
-
----
-
 # Slavic Mythology Deities
 
 Welcome to the Slavic Mythology Deities project! Explore the rich tapestry of Slavic folklore through a modern lens. Immerse yourself in the mystical world of Slavic gods and goddesses, where ancient traditions meet contemporary representation.
