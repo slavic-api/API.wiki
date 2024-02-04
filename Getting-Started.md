@@ -19,10 +19,9 @@ To access the deity data and project resources, follow these steps:
 2. Use the `git clone` command to clone the repository to your local machine:
 
    ```sh
-   git clone https://github.com/yourusername/Slavic-Mythology-Deities.git
+   git clone https://github.com/slavic-api/API.git
    ```
 
-   Replace `yourusername` with your GitHub username.
 
 ## Explore the Data
 
